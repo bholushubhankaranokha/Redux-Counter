@@ -4,7 +4,7 @@ A simple counter application built using **React + Redux Toolkit** to demonstrat
 
 ## 🚀 Live Demo
 
-🔗 https://github.com/bholushubhankaranokha/Redux-Counter
+🔗 https://bholushubhankaranokha.github.io/Redux-Counter/
 
 ## 🚀 Features
 
@@ -24,16 +24,21 @@ A simple counter application built using **React + Redux Toolkit** to demonstrat
 - JavaScript
 - CSS
 
-## 📂 Project Structure
+## 📂 Folder Structure
 
-src
- ├── App.jsx
- ├── main.jsx
- ├── redux
- │   └── store.js
- └── features
-     └── counter
-         └── counterSlice.js
+```bash
+src/
+│
+├── App.jsx
+├── main.jsx
+│
+├── redux/
+│   └── store.js
+│
+└── features/
+    └── counter/
+        └── counterSlice.js
+```
 
 
 ## 🧠 Redux Flow
